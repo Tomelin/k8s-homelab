@@ -43,6 +43,24 @@ spec:
       securityContext:
         {{- toYaml . | nindent 8 }}
       {{- end }}
+      {{- if .Values.sonoffLAN.enabled }}
+      initContainers:
+        - name: install-sonofflan
+          image: {{ .Values.sonoffLAN.installerImage | quote }}
+          command: ["/bin/sh", "-ec"]
+          args:
+            - |
+              wget -qO /tmp/sonofflan.tar.gz "https://github.com/AlexxIT/SonoffLAN/archive/refs/tags/${SONOFFLAN_VERSION}.tar.gz"
+              tar -xzf /tmp/sonofflan.tar.gz -C /tmp
+              cp -R /tmp/SonoffLAN-*/custom_components/sonoff/. /sonofflan/
+              test -f /sonofflan/manifest.json
+          env:
+            - name: SONOFFLAN_VERSION
+              value: {{ .Values.sonoffLAN.version | quote }}
+          volumeMounts:
+            - name: sonofflan
+              mountPath: /sonofflan
+      {{- end }}
       containers:
         - name: {{ .Chart.Name }}
           {{- with .Values.securityContext }}
@@ -71,10 +89,15 @@ spec:
           resources:
             {{- toYaml . | nindent 12 }}
           {{- end }}
-          {{- if or .Values.volumeMounts .Values.config.enabled }}
+          {{- if or .Values.volumeMounts .Values.config.enabled .Values.sonoffLAN.enabled }}
           volumeMounts:
             {{- with .Values.volumeMounts }}
             {{- toYaml . | nindent 12 }}
+            {{- end }}
+            {{- if .Values.sonoffLAN.enabled }}
+            - name: sonofflan
+              mountPath: /config/custom_components/sonoff
+              readOnly: true
             {{- end }}
             {{- if .Values.config.enabled }}
             - name: configuration
@@ -83,10 +106,14 @@ spec:
               readOnly: true
             {{- end }}
           {{- end }}
-      {{- if or .Values.volumes .Values.config.enabled }}
+      {{- if or .Values.volumes .Values.config.enabled .Values.sonoffLAN.enabled }}
       volumes:
         {{- with .Values.volumes }}
         {{- toYaml . | nindent 8 }}
+        {{- end }}
+        {{- if .Values.sonoffLAN.enabled }}
+        - name: sonofflan
+          emptyDir: {}
         {{- end }}
         {{- if .Values.config.enabled }}
         - name: configuration
