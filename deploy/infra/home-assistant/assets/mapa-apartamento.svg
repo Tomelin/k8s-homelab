@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="25 25 810 390" role="img" aria-labelledby="title description">
   <title id="title">Mapa do apartamento</title>
-  <desc id="description">Planta esquemática, sem escala: cozinha e lavanderia à esquerda, estar e jantar ao lado, banheiros e circulação na parte superior, dormitório 2, dormitório 1 e suíte à direita.</desc>
+  <desc id="description">Planta esquemática, sem escala: cozinha e lavanderia à esquerda, estar e jantar ao lado, escritório, banheiro social e banheiro da suíte lado a lado na parte superior, dormitório 2, dormitório 1 e suíte à direita.</desc>
   <style>
     .floor { fill: #f8fafc; }
     .service { fill: #eaf5ee; }
@@ -26,7 +26,8 @@
     <rect class="service" x="50" y="100" width="140" height="290" />
     <rect class="social" x="190" y="140" width="140" height="250" />
     <rect class="private" x="330" y="190" width="480" height="180" />
-    <rect class="service" x="355" y="55" width="90" height="85" />
+    <rect class="private" x="355" y="55" width="90" height="85" />
+    <rect class="service" x="445" y="55" width="70" height="85" />
     <rect class="service" x="515" y="55" width="125" height="85" />
     <rect class="circulation" x="330" y="140" width="480" height="50" />
   </g>
@@ -37,10 +38,11 @@
   <path class="wall" d="M330 190 V370 M490 190 V370 M650 190 V370" />
   <path class="wall" d="M330 190 H365 M410 190 H535 M580 190 H690 M735 190 H810" />
   <path class="wall" d="M355 55 V140 M445 55 V140 M515 55 V140 M640 55 V140" />
-  <path class="wall" d="M355 140 H375 M415 140 H445 M515 140 H550 M595 140 H640" />
+  <path class="wall" d="M355 140 H375 M415 140 H457 M500 140 H550 M595 140 H640" />
 
   <path class="door" d="M250 55 V100 A45 45 0 0 0 295 55" />
   <path class="door" d="M375 140 V180 A40 40 0 0 0 415 140" />
+  <path class="door" d="M457 140 V183 A43 43 0 0 0 500 140" />
   <path class="door" d="M550 140 V185 A45 45 0 0 0 595 140" />
   <path class="door" d="M365 190 V235 A45 45 0 0 0 410 190" />
   <path class="door" d="M535 190 V235 A45 45 0 0 0 580 190" />
@@ -52,8 +54,8 @@
   <text class="small-name" x="120" y="120">Duto / churr.</text>
   <text class="room-name" x="120" y="265"><tspan x="120" dy="-10">Cozinha /</tspan><tspan x="120" dy="22">lavanderia</tspan></text>
   <text class="room-name" x="260" y="260"><tspan x="260" dy="-10">Estar /</tspan><tspan x="260" dy="22">jantar</tspan></text>
-  <text class="small-name" x="400" y="100"><tspan x="400" dy="-8">Banho</tspan><tspan x="400" dy="18">social</tspan></text>
-  <text class="small-name" x="480" y="100">Shaft</text>
+  <text class="small-name" x="400" y="85">Office</text>
+  <text class="small-name" x="480" y="100"><tspan x="480" dy="-8">Banho</tspan><tspan x="480" dy="18">social</tspan></text>
   <text class="small-name" x="577" y="100"><tspan x="577" dy="-8">Banho</tspan><tspan x="577" dy="18">suíte</tspan></text>
   <text class="small-name" x="560" y="164">Circulação</text>
   <text class="room-name" x="410" y="280">Dormitório 2</text>

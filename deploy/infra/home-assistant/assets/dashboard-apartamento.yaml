@@ -4,6 +4,30 @@ views:
     icon: mdi:floor-plan
     type: panel
     cards:
-      - type: picture
+      - type: picture-elements
         image: media-source://media_source/local/mapa-apartamento.svg
-        alt_text: Planta esquemática do apartamento, sem escala
+        elements:
+          - type: state-icon
+            entity: lock.fechadura
+            title: Fechadura da entrada
+            tap_action:
+              action: more-info
+            style:
+              left: 30.5%
+              top: 19.2%
+          - type: state-icon
+            entity: switch.entrada_sonoff_10029acefa_1
+            title: Sala de estar - Entrada
+            tap_action:
+              action: toggle
+            style:
+              left: 29.6%
+              top: 37.2%
+          - type: state-icon
+            entity: switch.office_sonoff_a440044b70
+            title: Office
+            tap_action:
+              action: toggle
+            style:
+              left: 46.3%
+              top: 23.6%
