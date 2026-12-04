@@ -2,6 +2,7 @@ views:
   - title: Apartamento
     path: apartamento
     icon: mdi:floor-plan
+    type: panel
     cards:
       - type: picture
         image: media-source://media_source/local/mapa-apartamento.svg
