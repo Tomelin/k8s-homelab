@@ -97,6 +97,14 @@ config:
   enabled: true
   configuration: |-
     default_config:
+    lovelace:
+      dashboards:
+        mapa-apartamento:
+          mode: yaml
+          filename: dashboard-apartamento.yaml
+          title: Apartamento
+          icon: mdi:floor-plan
+          show_in_sidebar: true
 
 resources: {}
   # We usually recommend not to specify default resources and to leave this as a conscious
