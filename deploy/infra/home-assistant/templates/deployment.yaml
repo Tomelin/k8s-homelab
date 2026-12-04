@@ -107,7 +107,7 @@ spec:
             - name: configuration
               mountPath: /config/dashboard-apartamento.yaml
               subPath: dashboard-apartamento.yaml
-              readOnly: true
+              readOnly: false
             - name: configuration
               mountPath: /media/mapa-apartamento.svg
               subPath: mapa-apartamento.svg
