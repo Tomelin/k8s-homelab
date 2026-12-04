@@ -9,4 +9,8 @@ metadata:
 data:
   configuration.yaml: |-
     {{- .Values.config.configuration | nindent 4 }}
+  dashboard-apartamento.yaml: |-
+    {{- .Files.Get "assets/dashboard-apartamento.yaml" | nindent 4 }}
+  mapa-apartamento.svg: |-
+    {{- .Files.Get "assets/mapa-apartamento.svg" | nindent 4 }}
 {{- end }}

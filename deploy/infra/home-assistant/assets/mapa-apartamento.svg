@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="25 25 810 390" role="img" aria-labelledby="title description">
+  <title id="title">Mapa do apartamento</title>
+  <desc id="description">Planta esquemática, sem escala: cozinha e lavanderia à esquerda, estar e jantar ao lado, banheiros e circulação na parte superior, dormitório 2, dormitório 1 e suíte à direita.</desc>
+  <style>
+    .floor { fill: #f8fafc; }
+    .service { fill: #eaf5ee; }
+    .social { fill: #eaf1fb; }
+    .private { fill: #f1eef9; }
+    .circulation { fill: #f0f2f5; }
+    .outer-wall { fill: none; stroke: #253446; stroke-width: 6; stroke-linejoin: round; stroke-linecap: square; }
+    .wall { fill: none; stroke: #253446; stroke-width: 4; stroke-linecap: square; }
+    .light-wall { fill: none; stroke: #768495; stroke-width: 2; stroke-dasharray: 6 5; }
+    .door { fill: none; stroke: #768495; stroke-width: 1.8; }
+    .window { fill: none; stroke: #4593c9; stroke-width: 5; stroke-linecap: round; }
+    .room-name { fill: #253446; font: 500 16px Arial, sans-serif; text-anchor: middle; dominant-baseline: middle; }
+    .small-name { fill: #253446; font: 500 13px Arial, sans-serif; text-anchor: middle; dominant-baseline: middle; }
+    .entry-name { fill: #59697a; font: 12px Arial, sans-serif; text-anchor: middle; }
+  </style>
+  <defs>
+    <clipPath id="apartment-boundary">
+      <path d="M50 100 H220 V55 H810 V390 H728 V370 H332 V390 H50 Z" />
+    </clipPath>
+  </defs>
+  <path class="floor" d="M50 100 H220 V55 H810 V390 H728 V370 H332 V390 H50 Z" />
+  <g clip-path="url(#apartment-boundary)">
+    <rect class="service" x="50" y="100" width="140" height="290" />
+    <rect class="social" x="190" y="140" width="140" height="250" />
+    <rect class="private" x="330" y="190" width="480" height="180" />
+    <rect class="service" x="355" y="55" width="90" height="85" />
+    <rect class="service" x="515" y="55" width="125" height="85" />
+    <rect class="circulation" x="330" y="140" width="480" height="50" />
+  </g>
+
+  <path class="outer-wall" d="M50 100 H220 V55 H250 M295 55 H810 V390 H728 V370 H332 V390 H50 V100" />
+  <path class="wall" d="M50 140 H190 M190 140 V390" />
+  <path class="light-wall" d="M190 205 V340" />
+  <path class="wall" d="M330 190 V370 M490 190 V370 M650 190 V370" />
+  <path class="wall" d="M330 190 H365 M410 190 H535 M580 190 H690 M735 190 H810" />
+  <path class="wall" d="M355 55 V140 M445 55 V140 M515 55 V140 M640 55 V140" />
+  <path class="wall" d="M355 140 H375 M415 140 H445 M515 140 H550 M595 140 H640" />
+
+  <path class="door" d="M250 55 V100 A45 45 0 0 0 295 55" />
+  <path class="door" d="M375 140 V180 A40 40 0 0 0 415 140" />
+  <path class="door" d="M550 140 V185 A45 45 0 0 0 595 140" />
+  <path class="door" d="M365 190 V235 A45 45 0 0 0 410 190" />
+  <path class="door" d="M535 190 V235 A45 45 0 0 0 580 190" />
+  <path class="door" d="M690 190 V235 A45 45 0 0 0 735 190" />
+
+  <path class="window" d="M88 390 H168 M215 390 H305 M365 370 H460 M520 370 H625 M680 370 H715 M730 390 H785" />
+  <path class="window" d="M50 175 V285 M810 195 V325" />
+
+  <text class="small-name" x="120" y="120">Duto / churr.</text>
+  <text class="room-name" x="120" y="265"><tspan x="120" dy="-10">Cozinha /</tspan><tspan x="120" dy="22">lavanderia</tspan></text>
+  <text class="room-name" x="260" y="260"><tspan x="260" dy="-10">Estar /</tspan><tspan x="260" dy="22">jantar</tspan></text>
+  <text class="small-name" x="400" y="100"><tspan x="400" dy="-8">Banho</tspan><tspan x="400" dy="18">social</tspan></text>
+  <text class="small-name" x="480" y="100">Shaft</text>
+  <text class="small-name" x="577" y="100"><tspan x="577" dy="-8">Banho</tspan><tspan x="577" dy="18">suíte</tspan></text>
+  <text class="small-name" x="560" y="164">Circulação</text>
+  <text class="room-name" x="410" y="280">Dormitório 2</text>
+  <text class="room-name" x="570" y="280">Dormitório 1</text>
+  <text class="room-name" x="730" y="280">Suíte</text>
+  <text class="entry-name" x="272" y="44">Entrada</text>
+</svg>

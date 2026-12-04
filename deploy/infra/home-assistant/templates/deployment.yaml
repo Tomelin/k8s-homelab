@@ -104,6 +104,14 @@ spec:
               mountPath: /config/configuration.yaml
               subPath: configuration.yaml
               readOnly: true
+            - name: configuration
+              mountPath: /config/dashboard-apartamento.yaml
+              subPath: dashboard-apartamento.yaml
+              readOnly: true
+            - name: configuration
+              mountPath: /media/mapa-apartamento.svg
+              subPath: mapa-apartamento.svg
+              readOnly: true
             {{- end }}
           {{- end }}
       {{- if or .Values.volumes .Values.config.enabled .Values.sonoffLAN.enabled }}
